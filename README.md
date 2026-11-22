@@ -20,17 +20,12 @@ Arth is a collaborative project; the [original team repository](https://github.c
 
 ## Open source
 
-I contribute bug fixes, regression tests, and documentation to developer tools and Python libraries.
-
-**Selected merged contributions**
-
-| Project | Contribution | Merged PRs |
-| --- | --- | --- |
-| **agentest** | Added test-class selection to the CLI, documented a strict GitHub Actions gate, and enabled listing repository extensions. | [#106](https://github.com/srpadmanabhuni/agentest/pull/106), [#107](https://github.com/srpadmanabhuni/agentest/pull/107), [#112](https://github.com/srpadmanabhuni/agentest/pull/112) |
-| **wheelgap** | Added per-target dependency hints to SARIF reports while preserving existing code-scanning alert identities. | [#469](https://github.com/wheelgap/wheelgap/pull/469) |
-| **cv-benchkit** | Added image-dimension validation for YOLO-to-COCO conversion, with regression tests for invalid inputs. | [#20](https://github.com/udayraj1238/cv-benchkit/pull/20) |
-
-**Under review:** [Cheerio #5745](https://github.com/cheeriojs/cheerio/pull/5745) preserves document nodes during HTML rendering; [Goldener #427](https://github.com/goldener-data/goldener/pull/427) exposes `GoldVectorizer` through the public package API.
+| Project | Selected merged contribution |
+| --- | --- |
+| **Cheerio** | Fixed HTML rendering that could drop elements and comments from templates, with regression tests for repeated rendering. [PR #5745](https://github.com/cheeriojs/cheerio/pull/5745) |
+| **agentest** | Four merged PRs for AI agent testing, including CLI selection by test class and a fix that makes the tool-order check recognize multiple ID key formats. [PR #106](https://github.com/srpadmanabhuni/agentest/pull/106) · [PR #168](https://github.com/srpadmanabhuni/agentest/pull/168) |
+| **aisync** | Fixed file-claim overlap detection so equivalent paths are recognized as the same file during multi-agent coordination. [PR #38](https://github.com/MaxonT/aisync/pull/38) |
+| **wheelgap** | Added direct-dependency hints to SARIF alerts so users can trace transitive dependency gaps while preserving existing alert fingerprints. [PR #469](https://github.com/wheelgap/wheelgap/pull/469) |
 
 [Browse all my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACyberKun)
 
