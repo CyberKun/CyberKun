@@ -4,7 +4,7 @@
 
 I'm an Electronics and Communication Engineering undergraduate at **LNMIIT, Jaipur (Class of 2028)**. I work on algorithms, backend systems, and applications built with AI agents.
 
-My team won **1st place nationally at Fetch-A-Thon 3.0 (2026)** with Arth.ai. My contribution focused on multi-agent orchestration and protocol integration using Fetch.ai uAgents, Agentverse, and ASI:One.
+My team won **1st place nationally at Fetch-A-Thon 3.0 (2026)** with Arth.ai. I worked on the orchestrator that routes sales from chat to the ledger and inventory agents and brings their proposed changes back to ASI:One for the shopkeeper to confirm. My role included inter-agent messaging with Fetch.ai uAgents and mailbox integration with Agentverse.
 
 ## Selected projects
 
@@ -22,6 +22,7 @@ Arth is a collaborative project; the [original team repository](https://github.c
 
 | Project | Selected merged contribution |
 | --- | --- |
+| **Arth.ai** | I added message-ID tracing so the team can see when the orchestrator receives a message and whether it tries to send a review card. I also added GitHub Actions CI with PostgreSQL 16 so database-backed tests run on every PR. [Mailbox tracing #1](https://github.com/suppiyush/arth.ai/pull/1) · [PostgreSQL CI #2](https://github.com/suppiyush/arth.ai/pull/2) |
 | **Cheerio** | Fixed HTML rendering that could drop elements and comments from templates, with regression tests for repeated rendering. [PR #5745](https://github.com/cheeriojs/cheerio/pull/5745) |
 | **agentest** | Four merged PRs for AI agent testing, including CLI selection by test class and a fix that makes the tool-order check recognize multiple ID key formats. [PR #106](https://github.com/srpadmanabhuni/agentest/pull/106) · [PR #168](https://github.com/srpadmanabhuni/agentest/pull/168) |
 | **aisync** | Fixed file-claim overlap detection so equivalent paths are recognized as the same file during multi-agent coordination. [PR #38](https://github.com/MaxonT/aisync/pull/38) |
