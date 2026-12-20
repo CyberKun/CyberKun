@@ -1,48 +1,50 @@
 # Aditya Singh Bakawat
 
-**C++ and Python developer · Competitive programming · AI agents**
+I build backend systems and AI agents in **C++ and Python**. I’m studying Electronics and Communication Engineering at **LNMIIT Jaipur** (Class of 2028), where I also set and test problems and teach competitive programming at Cybros, our coding club.
 
-I'm an Electronics and Communication Engineering undergraduate at **LNMIIT, Jaipur (Class of 2028)**. I work on algorithms, backend systems, and applications built with AI agents.
+[LinkedIn](https://www.linkedin.com/in/aditya-singh-bakawat-5015a9323/) · [Email](mailto:adityasabakawat@gmail.com) · [Codeforces](https://codeforces.com/profile/Bruten) · [LeetCode](https://leetcode.com/u/Onee_Chan/) · [CodeChef](https://www.codechef.com/users/main_noble_29)
 
-My team won **1st place nationally at Fetch-A-Thon 3.0 (2026)** with Arth.ai. I worked on the orchestrator that routes sales from chat to the ledger and inventory agents and brings their proposed changes back to ASI:One for the shopkeeper to confirm. My role included inter-agent messaging with Fetch.ai uAgents and mailbox integration with Agentverse.
+## Featured work
 
-## Selected projects
+### [Virasat · विरासत](https://github.com/CyberKun/Virasat) — Family recipes from video
 
-| Project | Focus |
+When someone says *“thoda sa”* (a little), how full was the spoon? Virasat pairs each spoken instruction with the moment it happens on camera. You can replay the gesture, check a measurement and save a family member’s answer alongside the recipe.
+
+The local app supports Hindi, Hinglish and English. We used AWS Strands Agents and Qwen3-VL to turn a cooking clip into recipe steps and check a photo against a step.
+
+[Try the interactive walkthrough](https://virasat-winter-kitchen.aditya-2896.chatgpt.site/?view=walkthrough) · [Watch the 2:54 demo](https://youtu.be/KZwVDPrAPpI)
+
+### [Arth.ai](https://github.com/CyberKun/arth.ai) — Conversational accounting for small shops in India
+
+Our team won **1st place nationally at Fetch-A-Thon 3.0 (2026)**. I worked on the orchestrator that sends a sale from chat to the ledger and inventory agents, then brings both proposed changes back to the shopkeeper for confirmation in ASI:One.
+
+I integrated Fetch.ai uAgents messaging with Agentverse and later added [mailbox tracing](https://github.com/suppiyush/arth.ai/pull/1) and [PostgreSQL tests in GitHub Actions](https://github.com/suppiyush/arth.ai/pull/2) to the [original team repository](https://github.com/suppiyush/arth.ai).
+
+## More projects
+
+| Project | What you can do |
 | --- | --- |
-| [Arth.ai](https://github.com/CyberKun/arth.ai) | Team-built conversational accounting for Indian small shops, using Python, Fetch.ai agents, and PostgreSQL. National winner at Fetch-A-Thon 3.0. |
-| [Fraud Ring Detection](https://github.com/CyberKun/fraud-ring-detection-engine) | Streaming graph-based fraud detection with dynamic connectivity, live alerts, and historical investigation. |
-| [GaitLens](https://github.com/CyberKun/gaitlens-backend) | Gait-analysis research backend with sensor-model and video-processing components. A research demo, not a medical diagnostic tool. |
-| [CommLab Copilot](https://github.com/CyberKun/CommLab-Copilot) | Reproducible BPSK communication experiments with reviewed configurations, background execution, and a Python/React workspace. |
-| [Arena Practice](https://arena-practice-ruby.vercel.app/contests) | Competitive programming workspace for contest discovery, problem search, practice queues, notes, and scheduled reviews. |
-
-Arth is a collaborative project; the [original team repository](https://github.com/suppiyush/arth.ai) and its contributor history preserve team credit.
+| [Fraud Ring Detection](https://github.com/CyberKun/fraud-ring-detection-engine) | Follow links between accounts that share cards or devices, then reconstruct the graph as it looked when an alert first fired. |
+| [CommLab Copilot](https://github.com/CyberKun/CommLab-Copilot) | Run and reproduce BPSK experiments, compare noise and fading models, and export plots. [Live demo](https://commlab-copilot.vercel.app) |
+| [Upsolve](https://github.com/CyberKun/upsolve) | Revisit unsolved Codeforces problems, record what you learned and schedule the next review. |
+| [Arena Practice](https://arena-practice-ruby.vercel.app/contests) | Find upcoming contests, search problems and build a practice queue. |
 
 ## Open source
 
-| Project | Selected merged contribution |
-| --- | --- |
-| **Arth.ai** | I added message-ID tracing so the team can see when the orchestrator receives a message and whether it tries to send a review card. I also added GitHub Actions CI with PostgreSQL 16 so database-backed tests run on every PR. [Mailbox tracing #1](https://github.com/suppiyush/arth.ai/pull/1) · [PostgreSQL CI #2](https://github.com/suppiyush/arth.ai/pull/2) |
-| **Cheerio** | Fixed HTML rendering that could drop elements and comments from templates, with regression tests for repeated rendering. [PR #5745](https://github.com/cheeriojs/cheerio/pull/5745) |
-| **agentest** | Nine merged PRs for AI agent testing. I fixed the evaluator so it flags a booking that still uses Tuesday after the user says “Actually, Friday please,” even if the agent makes the booking a turn later. [Booking correction fix #387](https://github.com/srpadmanabhuni/agentest/pull/387) · [All nine merged PRs](https://github.com/srpadmanabhuni/agentest/pulls?q=is%3Apr+is%3Amerged+author%3ACyberKun) |
-| **aisync** | Fixed file-claim overlap detection so equivalent paths are recognized as the same file during multi-agent coordination. [PR #38](https://github.com/MaxonT/aisync/pull/38) |
-| **wheelgap** | Added direct-dependency hints to SARIF alerts so users can trace transitive dependency gaps while preserving existing alert fingerprints. [PR #469](https://github.com/wheelgap/wheelgap/pull/469) |
+- **[agentest](https://github.com/srpadmanabhuni/agentest/pull/387)** — Fixed an evaluator that missed stale bookings. If a user changes Tuesday to Friday, it now catches an agent booking Tuesday even a turn later. [All nine merged PRs](https://github.com/srpadmanabhuni/agentest/pulls?q=is%3Apr+is%3Amerged+author%3ACyberKun)
+- **[Cheerio](https://github.com/cheeriojs/cheerio/pull/5745)** — Fixed a rendering bug that dropped elements and comments from HTML templates and added regression tests for repeated renders.
+- **[nlohmann/json](https://github.com/nlohmann/json/pull/6131)** — Corrected the documented conditions for C++ assertions and removed outdated diagnostic locations.
+- **[aisync](https://github.com/MaxonT/aisync/pull/38)** — Fixed a coordination bug that let two agents claim the same file through different paths.
+- **[wheelgap](https://github.com/wheelgap/wheelgap/pull/469)** — Added the direct dependency behind a transitive dependency gap to SARIF alerts while preserving alert fingerprints.
 
-[Browse all my pull requests](https://github.com/pulls?q=is%3Apr+author%3ACyberKun)
+[Browse my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ACyberKun)
 
-## Background
+## Tools I use
 
-- **LNMIIT:** B.Tech in Electronics and Communication Engineering, expected May 2028.
-- **Cybros, LNMIIT Coding Club:** Problem Setter, Tester, and Instructor; Algorithmic Problem Authoring, Peer Validation, and Competitive Programming Mentorship.
-- **Achievements:** Fetch-A-Thon 3.0 National Winner (2026); Flipkart GRiD 8.0 National Semifinalist.
+- **Languages** · C++, Python, Java, TypeScript, SQL and Bash
+- **Backend and infrastructure** · PostgreSQL, gRPC, Kafka, Spring Boot, Docker and Linux
+- **Agents** · Fetch.ai uAgents, Agentverse, ASI:One and AWS Strands Agents
 
-## Tools I work with
+## Competitive programming
 
-**Primary languages:** C++ and Python  
-**Also used:** Java, TypeScript, SQL, and Bash  
-**Backend and infrastructure:** PostgreSQL, Docker, gRPC, Kafka, Spring Boot, and Linux  
-**Agent development:** Fetch.ai uAgents, Agentverse, and ASI:One
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/aditya-singh-bakawat-5015a9323/) · [Email](mailto:adityasabakawat@gmail.com) · [Codeforces](https://codeforces.com/profile/Bruten) · [LeetCode](https://leetcode.com/u/Onee_Chan/) · [CodeChef](https://www.codechef.com/users/main_noble_29)
+I compete as [Bruten on Codeforces](https://codeforces.com/profile/Bruten) and keep my [C++ solutions](https://github.com/CyberKun/cf-solutions) organized by difficulty, with a separate collection for CSES. I was also a **national semifinalist in Flipkart GRiD 8.0**.
