@@ -1,4 +1,4 @@
-<img src="./assets/first-try.png" width="100%" alt="CyberKun — a smiling developer with silver hair and blue headphones behind a laptop">
+<img src="./assets/gojo-original-landscape.png" width="100%" alt="Gojo wearing a black blindfold, with cyan diagrams around his raised hand">
 
 <h1 align="center">Aditya Singh Bakawat</h1>
 <p align="center">
