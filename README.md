@@ -1,4 +1,4 @@
-<img src="./assets/cover.png" width="100%" alt="CyberKun — a white-haired figure above a blue city skyline">
+<img src="./assets/first-try.png" width="100%" alt="CyberKun — a smiling developer with silver hair and blue headphones behind a laptop">
 
 <h1 align="center">Aditya Singh Bakawat</h1>
 <p align="center">
