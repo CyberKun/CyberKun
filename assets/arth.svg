@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<rect width="640" height="360" fill="#0b121e"/>
+<g font-family="Arial,sans-serif" fill="#eaf5ff">
+<text x="35" y="49" font-size="23" font-weight="bold" fill="#66bfff">Arth.ai</text>
+<text x="602" y="48" text-anchor="end" font-size="18" fill="#afc1d8">Example sale</text>
+<path d="M320 121V151H166V183M320 151H474V183M166 245V266H474V245M320 266V291" stroke="#349eff" fill="none" stroke-width="3"/>
+<circle cx="320" cy="151" r="6" fill="#58baff"/>
+<g text-anchor="middle">
+<rect x="76" y="70" width="488" height="58" rx="16" fill="#164c86"/>
+<text x="320" y="107" font-size="24">“Sold 2 bags of cement for ₹800”</text>
+<g fill="#14273c" stroke="#315474" stroke-width="2">
+<rect x="34" y="174" width="264" height="72" rx="12"/>
+<rect x="342" y="174" width="264" height="72" rx="12"/>
+</g>
+<g fill="#92cfff" font-size="18">
+<text x="166" y="201">Ledger agent</text><text x="474" y="201">Inventory agent</text>
+</g>
+<g font-weight="bold" font-size="24">
+<text x="166" y="230">+ ₹800</text><text x="474" y="230">− 2 bags</text>
+</g>
+<rect x="113" y="284" width="414" height="51" rx="25" fill="#103831"/>
+<text x="320" y="317" fill="#7feacb" font-size="22">Shopkeeper reviews both changes</text>
+</g></g></svg>

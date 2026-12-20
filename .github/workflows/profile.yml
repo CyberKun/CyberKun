@@ -1,0 +1,24 @@
+name: Refresh profile graphics
+on:
+  schedule:
+    - cron: "27 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/refresh.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish updated cards
+        run: |
+          git add assets/codeforces.svg assets/leetcode.svg assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public profile stats"
+          git push

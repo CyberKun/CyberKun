@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="52" viewBox="0 0 600 52">
+<style>
+text{font: bold 26px monospace;fill:#228ced;text-anchor:middle}
+.role{opacity:0;animation:swap 12s infinite}
+.b{animation-delay:4s}.c{animation-delay:8s}
+@keyframes swap{0%,30%{opacity:1}33%,100%{opacity:0}}
+@keyframes reveal{0%{width:0}12%,100%{width:600px}}
+#mask{animation:reveal 4s steps(35) infinite}
+@media(prefers-reduced-motion:reduce){.role,#mask{animation:none}.a{opacity:1}}
+</style>
+<defs><clipPath id="reveal"><rect id="mask" width="600" height="52"/></clipPath></defs>
+<g clip-path="url(#reveal)">
+<text class="role a" x="300" y="35">&gt; C++ developer_</text>
+<text class="role b" x="300" y="35">&gt; AI agent builder_</text>
+<text class="role c" x="300" y="35">&gt; Competitive programmer_</text>
+</g></svg>
