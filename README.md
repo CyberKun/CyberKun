@@ -1,77 +1,115 @@
-<img src="./assets/gojo-banner-3x1.png" width="100%" alt="Gojo wearing a black blindfold, with cyan diagrams around his raised hand">
+<div align="center">
 
-<h1 align="center">Aditya Singh Bakawat</h1>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · cyberkun</sub></p>
+<h1>Aditya Singh Bakawat</h1>
+<h2>Backend or systems engineer</h2>
+<p>I build backend systems and AI agents in C++ and Python. Competitive programmer and problem setter .</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/cyberkun">GitHub</a> &nbsp;·&nbsp; <a href="https://codeforces.com/profile/Bruten">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/186809931?u=3376bdb996cb3defc2fbe57cabd13b55ee0cf966&amp;v=4" width="180" alt="Aditya Singh Bakawat GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Python · C++</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>17 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>1,051 contributions · 82 active days</p></td>
+</tr>
+</table>
+
+<p><sub>I build backend systems and AI agents in C++ and Python. Competitive programmer and problem setter .</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>17</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>1,051</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
 <p align="center">
-  <img src="./assets/intro.svg" width="460" alt="C++ developer · AI agent builder · Competitive programmer"><br>
-  <a href="https://www.linkedin.com/in/aditya-singh-bakawat-5015a9323/">LinkedIn</a> ·
-  <a href="mailto:adityasabakawat@gmail.com">Email</a> ·
-  <a href="https://codeforces.com/profile/Bruten">Codeforces</a> ·
-  <a href="https://leetcode.com/u/Onee_Chan/">LeetCode</a> ·
-  <a href="https://www.codechef.com/users/main_noble_29">CodeChef</a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=cyberkun"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Aditya Singh Bakawat GitHub proof metrics" />
+</picture></a>
 </p>
 
-I build backend systems and AI agents in **C++ and Python**. I study Electronics and Communication Engineering at **LNMIIT Jaipur** (Class of 2028), where I set and test problems and teach competitive programming at Cybros.
+<h2>Selected work</h2>
 
-**Fetch-A-Thon 3.0** · National winner (2026)<br>
-**Flipkart GRiD 8.0** · National semifinalist
-
-## Featured projects
-
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/CyberKun/Virasat"><img width="100%" src="https://raw.githubusercontent.com/CyberKun/Virasat/main/docs/screenshots/walkthrough.png" alt="Virasat cooking video with timestamped recipe notes"></a>
-<h3><a href="https://github.com/CyberKun/Virasat">Virasat · विरासत</a></h3>
-<p>How much is <em>thoda sa</em>? Replay the exact moment someone tips the spoon in a family cooking video.</p>
-<p>We used AWS Strands Agents and Qwen3-VL to turn Hindi, Hinglish and English videos into recipe steps.</p>
-<a href="https://virasat-winter-kitchen.aditya-2896.chatgpt.site/?view=walkthrough">Try it</a> · <a href="https://youtu.be/KZwVDPrAPpI">Watch the demo</a>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&repos=cyberkun%2FVirasat%2Ccyberkun%2Farth.ai%2Ccyberkun%2Ffraud-ring-detection-engine%2Ccyberkun%2FCommLab-Copilot&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&repos=cyberkun%2FVirasat%2Ccyberkun%2Farth.ai%2Ccyberkun%2Ffraud-ring-detection-engine%2Ccyberkun%2FCommLab-Copilot&v=recruiter-projects-1&mode=dark" width="100%" alt="Aditya Singh Bakawat selected projects" />
+</picture>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/CyberKun/arth.ai"><img width="100%" src="./assets/arth.svg" alt="A sale goes to ledger and inventory agents for the shopkeeper to review"></a>
-<h3><a href="https://github.com/CyberKun/arth.ai">Arth.ai</a></h3>
-<p>I worked on the orchestrator that sends chat sales to ledger and inventory agents. Shopkeepers confirm both changes in ASI:One.</p>
-<p>I integrated Fetch.ai uAgents with Agentverse and added tracing and PostgreSQL tests.</p>
-<a href="https://github.com/suppiyush/arth.ai">Team repo</a> · <a href="https://github.com/suppiyush/arth.ai/pull/1">Tracing</a> · <a href="https://github.com/suppiyush/arth.ai/pull/2">CI</a>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/CyberKun/Virasat">Virasat</a></h3>
+<p>Turn Hindi, Hinglish or English cooking videos into family recipes. Replay the exact moment behind each step and add your own notes.</p>
+<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/CyberKun/Virasat">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
-## More projects
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/CyberKun/arth.ai">arth.ai</a></h3><p>Shopkeepers record sales in chat and review ledger and inventory updates proposed by Fetch.ai agents. First place nationally at Fetch-A-Thon 3.0.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/CyberKun/fraud-ring-detection-engine">fraud-ring-detection-engine</a></h3><p>A C++ graph engine that tracks accounts linked by shared cards or devices and reconstructs those connections at the time of a fraud alert.</p><p><sub>C++ · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/CyberKun/CommLab-Copilot">CommLab-Copilot</a></h3><p>Run reproducible BPSK simulations in Python and compare bit error rates under noise and Rayleigh fading in a React dashboard.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-| Project | What you can do |
-| --- | --- |
-| [Fraud Ring Detection](https://github.com/CyberKun/fraud-ring-detection-engine) | Follow links between accounts that share cards or devices, then reconstruct the graph as it looked when an alert first fired. |
-| [CommLab Copilot](https://github.com/CyberKun/CommLab-Copilot) | Run and reproduce BPSK experiments, compare noise and fading models, and export plots. [Live demo](https://commlab-copilot.vercel.app) |
-| [Upsolve](https://github.com/CyberKun/upsolve) | Revisit unsolved Codeforces problems, record what you learned and schedule the next review. |
-| [Arena Practice](https://arena-practice-ruby.vercel.app/contests) | Find upcoming contests, search problems and build a practice queue. |
-
-## Open source
-
-- **[agentest](https://github.com/srpadmanabhuni/agentest/pull/387)** — Fixed an evaluator that missed stale bookings. If a user changes Tuesday to Friday, it now catches an agent booking Tuesday even a turn later. [All nine merged PRs](https://github.com/srpadmanabhuni/agentest/pulls?q=is%3Apr+is%3Amerged+author%3ACyberKun)
-- **[Cheerio](https://github.com/cheeriojs/cheerio/pull/5745)** — Fixed a rendering bug that dropped elements and comments from HTML templates and added regression tests for repeated renders.
-- **[nlohmann/json](https://github.com/nlohmann/json/pull/6131)** — Corrected the documented conditions for C++ assertions and removed outdated diagnostic locations.
-- **[aisync](https://github.com/MaxonT/aisync/pull/38)** — Fixed a coordination bug that let two agents claim the same file through different paths.
-- **[wheelgap](https://github.com/wheelgap/wheelgap/pull/469)** — Added the direct dependency behind a transitive dependency gap to SARIF alerts while preserving alert fingerprints.
-
-[Browse my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ACyberKun)
-
-## Competitive programming
+<h2>Technical toolkit</h2>
 
 <p align="center">
-<a href="https://codeforces.com/profile/Bruten"><img width="49%" src="./assets/codeforces.svg" alt="Codeforces rating and peak for Bruten"></a>
-<a href="https://leetcode.com/u/Onee_Chan/"><img width="49%" src="./assets/leetcode.svg" alt="LeetCode problems solved by difficulty for Onee_Chan"></a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aditya Singh Bakawat technology stack" />
+</picture>
 </p>
 
-I keep my [C++ solutions](https://github.com/CyberKun/cf-solutions) organized by difficulty, with separate collections for CSES and SPOJ.
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>37% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>22% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>15% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>14% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
 
-## Tools I use
+<h2>Consistency signal</h2>
 
-<p align="center"><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cpp,py,java,ts,postgres,docker,kafka,spring,linux,git" width="540" alt="C++, Python, Java, TypeScript, PostgreSQL, Docker, Kafka, Spring, Linux and Git"></a></p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=cyberkun&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186809931%3Fu%3D3376bdb996cb3defc2fbe57cabd13b55ee0cf966%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Aditya Singh Bakawat contribution activity" />
+</picture>
+</p>
 
-I also work with SQL, Bash, gRPC, Fetch.ai uAgents, Agentverse and AWS Strands Agents.
+<hr />
 
-## GitHub activity
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/cyberkun">GitHub</a><br /><a href="https://codeforces.com/profile/Bruten">Website</a></td>
+</tr>
+</table>
 
-<img src="./assets/activity.svg" width="100%" alt="Weekly GitHub contributions over the last 26 weeks">
-
-[Profile stats refresh daily](.github/workflows/profile.yml). Each chart shows its latest successful update.
+<p align="center"><sub>Aditya Singh Bakawat · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=cyberkun">GitSkins</a></sub></p>
